@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>محاسبه محصولات</title>
+</head>
+
+<body bgcolor="white">
+<center>
+<script type="text/javascript">
+function price()
+{
+var a =Number(document.getElementById("txt1").value);
+var b =Number(document.getElementById("txt2").value);
+document.getElementById("txt3").value = a+b;
+}
+	</script>
+	 محاسبه قابل پرداخت محصول<br/>
+	<br/>
+	پسته:
+	<input type="text" name="txt1" id="txt1"/>
+	<br/><br/>
+	زعفران:
+	<input type="text" name="txt2" id="txt2"/>
+	<br/><br/>
+	قیمت کل:
+	<input type="text" name="txt3" id="txt3"/>
+	<br/><br/>
+	<input type="button" value="مبلغ قابل پرداخت" onClick="price()"/>
+	</center>
+
+</body>
+    </html>
